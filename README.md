@@ -9,4 +9,5 @@ A console-based Java program to manage student grades, made for my CodeAlpha int
 
 ## How to run
 javac *.java
+
 java GradeTracker
